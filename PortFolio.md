@@ -1,5 +1,4 @@
 # PortFolio
-## Af Marcus W
 
 ## Før jeg gennemførte GF2 lærte jeg at
 * Installere og lave simple konfigurationer af windows 10
